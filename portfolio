@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sameer Hussain | Portfolio</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+}
+
+section{
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-top:10px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.skills span{
+    display:inline-block;
+    background:#222;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding:15px;
+    background:#222;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sameer Hussain</h1>
+<p>Full Stack Developer</p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="container">
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>I am a final-year BCA student interested in building responsive and user-friendly web applications. I work with technologies like HTML, CSS, JavaScript, React.js, Node.js and MySQL.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>React.js</span>
+<span>Node.js</span>
+<span>MySQL</span>
+<span>Git</span>
+<span>GitHub</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>A responsive personal portfolio website built using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<h3>Task Manager App</h3>
+<p>A web-based system to manage traffic fine records using PHP and MySQL.</p>
+</div>
+
+<div class="card">
+<h3>Contact Page with API</h3>
+<p>A dynamic contact page that fetches data from an API using JavaScript.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: sam1224567890@gmail.com</p>
+<p>GitHub: github.com/SameerHussain444</p>
+<p>LinkedIn: linkedin.com/in/sameer-hussain</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 Sameer Hussain</p>
+</footer>
+
+</body>
+</html>
